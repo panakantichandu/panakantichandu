@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" width="960" height="224" role="img" aria-labelledby="t d">
+<title id="t">Technology stack</title>
+<desc id="d">A request travels from a React front end to a Spring Boot service, through Kafka, to a MySQL database. The back end sits inside AWS.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#f2f7f5}
+.mono{font-family:ui-monospace,Consolas,Menlo,monospace;white-space:pre}
+.mid{text-anchor:middle}
+.aws{animation:aws 1.6s linear infinite}@keyframes aws{to{stroke-dashoffset:-28}}
+.d0{opacity:0;animation:d0 6s linear infinite}@keyframes d0{0%,10.0%{opacity:0;transform:translateX(0)}10.1%{opacity:1}23.0%{opacity:1;transform:translateX(114.0px)}23.1%,100%{opacity:0;transform:translateX(114.0px)}}
+.d1{opacity:0;animation:d1 6s linear infinite}@keyframes d1{0%,36.7%{opacity:0;transform:translateX(0)}36.8%{opacity:1}49.7%{opacity:1;transform:translateX(50.0px)}49.8%,100%{opacity:0;transform:translateX(50.0px)}}
+.d2{opacity:0;animation:d2 6s linear infinite}@keyframes d2{0%,63.3%{opacity:0;transform:translateX(0)}63.4%{opacity:1}76.3%{opacity:1;transform:translateX(50.0px)}76.4%,100%{opacity:0;transform:translateX(50.0px)}}
+.n0{opacity:0;animation:n0 6s linear infinite}@keyframes n0{0%,0.0%{opacity:0}3.0%,14.0%{opacity:1}24.0%,100%{opacity:0}}
+.n1{opacity:0;animation:n1 6s linear infinite}@keyframes n1{0%,23.0%{opacity:0}26.0%,37.0%{opacity:1}47.0%,100%{opacity:0}}
+.n2{opacity:0;animation:n2 6s linear infinite}@keyframes n2{0%,49.7%{opacity:0}52.7%,63.7%{opacity:1}73.7%,100%{opacity:0}}
+.n3{opacity:0;animation:n3 6s linear infinite}@keyframes n3{0%,76.3%{opacity:0}79.3%,90.3%{opacity:1}100.3%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="960" height="224" rx="14" fill="#0d1f22"/>
+<rect x="292" y="42" width="636" height="158" rx="12" fill="none" stroke="#2c5350" stroke-width="2" stroke-dasharray="7 7" class="aws"/><rect x="314" y="28" width="116" height="28" fill="#0d1f22"/><text x="324" y="48" font-size="17" font-weight="600">AWS cloud</text>
+<path d="M206.0 126H320.0" stroke="#2c5350" stroke-width="3"/>
+<circle class="d0" cx="206.0" cy="126" r="6" fill="#ffb454"/>
+<path d="M480.0 126H530.0" stroke="#2c5350" stroke-width="3"/>
+<circle class="d1" cx="480.0" cy="126" r="6" fill="#ffb454"/>
+<path d="M690.0 126H740.0" stroke="#2c5350" stroke-width="3"/>
+<circle class="d2" cx="690.0" cy="126" r="6" fill="#ffb454"/>
+<rect x="46.0" y="88" width="160" height="76" rx="10" fill="#14302f" stroke="#2c5350" stroke-width="2"/><rect class="n0" x="46.0" y="88" width="160" height="76" rx="10" fill="none" stroke="#4fd1c5" stroke-width="3"/><text class="mid" x="126" y="121" font-size="20" font-weight="600">React</text><text class="mid" x="126" y="146" font-size="14" style="fill:#a5c0ba">HTML, CSS, JavaScript</text>
+<rect x="320.0" y="88" width="160" height="76" rx="10" fill="#14302f" stroke="#2c5350" stroke-width="2"/><rect class="n1" x="320.0" y="88" width="160" height="76" rx="10" fill="none" stroke="#4fd1c5" stroke-width="3"/><text class="mid" x="400" y="121" font-size="20" font-weight="600">Spring Boot</text><text class="mid" x="400" y="146" font-size="14" style="fill:#a5c0ba">Java, Hibernate</text>
+<rect x="530.0" y="88" width="160" height="76" rx="10" fill="#14302f" stroke="#2c5350" stroke-width="2"/><rect class="n2" x="530.0" y="88" width="160" height="76" rx="10" fill="none" stroke="#4fd1c5" stroke-width="3"/><text class="mid" x="610" y="121" font-size="20" font-weight="600">Kafka</text><text class="mid" x="610" y="146" font-size="14" style="fill:#a5c0ba">Event streaming</text>
+<rect x="740.0" y="88" width="160" height="76" rx="10" fill="#14302f" stroke="#2c5350" stroke-width="2"/><rect class="n3" x="740.0" y="88" width="160" height="76" rx="10" fill="none" stroke="#4fd1c5" stroke-width="3"/><text class="mid" x="820" y="121" font-size="20" font-weight="600">MySQL</text><text class="mid" x="820" y="146" font-size="14" style="fill:#a5c0ba">Relational data</text>
+</svg>

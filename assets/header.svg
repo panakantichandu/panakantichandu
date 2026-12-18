@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="t d">
+<title id="t">Chandu Panakanti, Java full stack developer</title>
+<desc id="d">A code card types out: role Java Full Stack Developer, background Data Analyst, stack Java, Spring Boot and React, based in Hyderabad, India, open to work.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#f2f7f5}
+.mono{font-family:ui-monospace,Consolas,Menlo,monospace;white-space:pre}
+.mid{text-anchor:middle}
+.bar{transform-origin:46px 0;animation:bar 16s ease-out infinite}@keyframes bar{0%{transform:scaleX(0)}8%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.c0{opacity:0;animation:c0 16s linear infinite}@keyframes c0{0%,3.75%{transform:scaleX(1);opacity:1;animation-timing-function:steps(28)}11.62%,97%{transform:scaleX(0);opacity:1}97.01%,100%{transform:scaleX(1);opacity:1}}
+.c0{transform-origin:750px 0}
+.c1{opacity:0;animation:c1 16s linear infinite}@keyframes c1{0%,13.19%{transform:scaleX(1);opacity:1;animation-timing-function:steps(38)}23.88%,97%{transform:scaleX(0);opacity:1}97.01%,100%{transform:scaleX(1);opacity:1}}
+.c1{transform-origin:836px 0}
+.c2{opacity:0;animation:c2 16s linear infinite}@keyframes c2{0%,25.44%{transform:scaleX(1);opacity:1;animation-timing-function:steps(31)}34.16%,97%{transform:scaleX(0);opacity:1}97.01%,100%{transform:scaleX(1);opacity:1}}
+.c2{transform-origin:776px 0}
+.c3{opacity:0;animation:c3 16s linear infinite}@keyframes c3{0%,35.72%{transform:scaleX(1);opacity:1;animation-timing-function:steps(42)}47.53%,97%{transform:scaleX(0);opacity:1}97.01%,100%{transform:scaleX(1);opacity:1}}
+.c3{transform-origin:870px 0}
+.c4{opacity:0;animation:c4 16s linear infinite}@keyframes c4{0%,49.09%{transform:scaleX(1);opacity:1;animation-timing-function:steps(32)}58.09%,97%{transform:scaleX(0);opacity:1}97.01%,100%{transform:scaleX(1);opacity:1}}
+.c4{transform-origin:784px 0}
+.c5{opacity:0;animation:c5 16s linear infinite}@keyframes c5{0%,59.66%{transform:scaleX(1);opacity:1;animation-timing-function:steps(22)}65.84%,97%{transform:scaleX(0);opacity:1}97.01%,100%{transform:scaleX(1);opacity:1}}
+.c5{transform-origin:698px 0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="960" height="280" rx="14" fill="#0d1f22"/>
+<text x="44" y="128" font-size="44" font-weight="700" letter-spacing="-1">Chandu Panakanti</text><rect class="bar" x="46" y="150" width="84" height="5" rx="2.5" fill="#ffb454"/><text x="45" y="192" font-size="22" style="fill:#a5c0ba">Java full stack developer</text>
+<rect x="482" y="32" width="444" height="216" rx="10" fill="#14302f" stroke="#2c5350" stroke-width="1.5"/>
+<text class="mono" xml:space="preserve" x="504" y="74" font-size="15"><tspan style="fill:#ffb454">var</tspan><tspan style="fill:#f2f7f5"> chandu = </tspan><tspan style="fill:#ffb454">new</tspan><tspan style="fill:#f2f7f5"> Developer()</tspan></text>
+<g class="c0"><rect x="503" y="56" width="247" height="26" fill="#14302f"/></g>
+<text class="mono" xml:space="preserve" x="504" y="104" font-size="15"><tspan style="fill:#f2f7f5">    .role(</tspan><tspan style="fill:#4fd1c5">"Java Full Stack Developer"</tspan><tspan style="fill:#f2f7f5">)</tspan></text>
+<g class="c1"><rect x="503" y="86" width="333" height="26" fill="#14302f"/></g>
+<text class="mono" xml:space="preserve" x="504" y="134" font-size="15"><tspan style="fill:#f2f7f5">    .background(</tspan><tspan style="fill:#4fd1c5">"Data Analyst"</tspan><tspan style="fill:#f2f7f5">)</tspan></text>
+<g class="c2"><rect x="503" y="116" width="273" height="26" fill="#14302f"/></g>
+<text class="mono" xml:space="preserve" x="504" y="164" font-size="15"><tspan style="fill:#f2f7f5">    .stack(</tspan><tspan style="fill:#4fd1c5">"Java"</tspan><tspan style="fill:#f2f7f5">, </tspan><tspan style="fill:#4fd1c5">"Spring Boot"</tspan><tspan style="fill:#f2f7f5">, </tspan><tspan style="fill:#4fd1c5">"React"</tspan><tspan style="fill:#f2f7f5">)</tspan></text>
+<g class="c3"><rect x="503" y="146" width="367" height="26" fill="#14302f"/></g>
+<text class="mono" xml:space="preserve" x="504" y="194" font-size="15"><tspan style="fill:#f2f7f5">    .basedIn(</tspan><tspan style="fill:#4fd1c5">"Hyderabad, India"</tspan><tspan style="fill:#f2f7f5">)</tspan></text>
+<g class="c4"><rect x="503" y="176" width="281" height="26" fill="#14302f"/></g>
+<text class="mono" xml:space="preserve" x="504" y="224" font-size="15"><tspan style="fill:#f2f7f5">    .openToWork(</tspan><tspan style="fill:#ffb454">true</tspan><tspan style="fill:#f2f7f5">);</tspan></text>
+<g class="c5"><rect x="503" y="206" width="195" height="26" fill="#14302f"/></g>
+</svg>
